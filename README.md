@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi, I'm Ravi Teja 👋
 
-<!--
-**ravitejamillaga-gif/ravitejamillaga-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 🎓 Software Engineering Student
+- 💻 Aspiring Backend Developer & Data Analyst
+- 🐍 Python Developer
+- 🗄️ SQL & PostgreSQL
+- 🌐 Flask & FastAPI
+- 📊 Learning Power BI & Data Analytics
+- 📚 Actively improving DSA and problem-solving skills
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Programming
+- Python
+- SQL
+
+### Backend
+- Flask
+- FastAPI
+- REST APIs
+
+### Database
+- SQLite
+- PostgreSQL
+
+### Data Analytics
+- Power BI
+- Pandas
+- Data Visualization
+
+### Tools
+- Git
+- GitHub
+- VS Code
+
+## Projects
+
+### WorkBoard
+A task management web application that helps users organize, track, and manage daily tasks efficiently. Built with Python, Flask, and SQLite, featuring task creation, updates, status tracking, and a user-friendly interface.
+
+### PocketLedger
+A personal finance management application designed to track income, expenses, and spending habits. Built using Python, Flask, and SQL to provide structured financial records and reporting.
+
+### Public Voice
+A citizen feedback and complaint management platform that enables users to report public issues and track their resolution status. Includes role-based access, complaint tracking, and administrative management features.
+
+### CustomerScope
+A data analytics project focused on customer behavior, sales performance, and business insights. Utilizes SQL, Python, and Power BI to perform data analysis, create dashboards, and support data-driven decision making.
+
+## Current Goals
+- Complete Public Voice
+- Build CustomerScope Analytics Dashboard
+- Learn Power BI and Advanced SQL
+- Strengthen DSA and Problem Solving
+- Prepare for Backend Developer and Data Analyst roles
+
+## Connect With Me
+
+- LinkedIn: [Add your LinkedIn profile link](https://www.linkedin.com/in/ravi-teja-millaga-b97615354)
+- GitHub: https://github.com/ravitejamillaga-gif
+- Email: ravitejamillaga@gmail.com
