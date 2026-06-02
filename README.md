@@ -1,62 +1,80 @@
 # Hi, I'm Ravi Teja 👋
 
-## About Me
+## 🚀 About Me
 - 🎓 Software Engineering Student
 - 💻 Aspiring Backend Developer & Data Analyst
 - 🐍 Python Developer
 - 🗄️ SQL & PostgreSQL
-- 🌐 Flask & FastAPI
+- 🌐 Flask & FastAPI Developer
 - 📊 Learning Power BI & Data Analytics
-- 📚 Actively improving DSA and problem-solving skills
+- 📚 Strong focus on DSA & problem-solving
 
-## Skills
+---
 
-### Programming
+## 🧠 Skills
+
+### 💻 Programming
 - Python
 - SQL
 
-### Backend
+### ⚙️ Backend Development
 - Flask
 - FastAPI
 - REST APIs
+- Authentication & Session Management
 
-### Database
+### 🗄️ Databases
 - SQLite
 - PostgreSQL
 
-### Data Analytics
+### 📊 Data Analytics
 - Power BI
 - Pandas
 - Data Visualization
 
-### Tools
-- Git
-- GitHub
+### 🛠️ Tools & Platforms
+- Git & GitHub
 - VS Code
+- Postman
 
-## Projects
+---
 
-### WorkBoard
-A task management web application that helps users organize, track, and manage daily tasks efficiently. Built with Python, Flask, and SQLite, featuring task creation, updates, status tracking, and a user-friendly interface.
+## 📁 Projects
 
-### PocketLedger
-A personal finance management application designed to track income, expenses, and spending habits. Built using Python, Flask, and SQL to provide structured financial records and reporting.
+### 🗳️ Public Voice
+A citizen feedback and complaint management platform that allows users to report public issues and track their resolution status.  
+Built with **Flask, SQLite, and Jinja2 templates**, featuring authentication, media uploads, and CRUD operations.
 
-### Public Voice
-A citizen feedback and complaint management platform that enables users to report public issues and track their resolution status. Includes role-based access, complaint tracking, and administrative management features.
+---
 
-### CustomerScope
-A data analytics project focused on customer behavior, sales performance, and business insights. Utilizes SQL, Python, and Power BI to perform data analysis, create dashboards, and support data-driven decision making.
+### ✅ WorkBoard
+A task management web application that helps users organize, track, and manage daily tasks efficiently.  
+Built using **Python, Flask, and SQLite**, with task creation, updates, and status tracking.
 
-## Current Goals
-- Complete Public Voice
-- Build CustomerScope Analytics Dashboard
-- Learn Power BI and Advanced SQL
-- Strengthen DSA and Problem Solving
-- Prepare for Backend Developer and Data Analyst roles
+---
 
-## Connect With Me
+### 💰 PocketLedger
+A personal finance management system to track income, expenses, and spending habits.  
+Built with **Python and SQL**, focusing on structured financial records and reporting.
 
-- LinkedIn: [Add your LinkedIn profile link](https://www.linkedin.com/in/ravi-teja-millaga-b97615354)
-- GitHub: https://github.com/ravitejamillaga-gif
-- Email: ravitejamillaga@gmail.com
+---
+
+### 📊 CustomerScope
+A data analytics project focused on customer behavior and business insights.  
+Uses **SQL, Python, and Power BI** for dashboards and data-driven decision making.
+
+---
+
+## 🎯 Current Goals
+- Complete Public Voice (Full-stack version)
+- Build CustomerScope Power BI Dashboard
+- Master Advanced SQL & Backend Development
+- Strengthen DSA & Problem Solving
+- Prepare for Backend / Data Analyst roles
+
+---
+
+## 🌐 Connect With Me
+- 🔗 LinkedIn: https://www.linkedin.com/in/ravi-teja-millaga-b97615354
+- 💻 GitHub: https://github.com/ravitejamillaga-gif
+- 📧 Email: ravitejamillaga@gmail.com
